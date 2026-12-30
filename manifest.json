@@ -1,0 +1,15 @@
+{
+  "display_name": "不懂就查",
+  "loading_order": 180,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "generate_interceptor": "bdjc_generateInterceptor",
+  "author": "不懂就查 Contributors",
+  "version": "1.4.1",
+  "homePage": "https://github.com/2511250664-dotcom/st-budongjiucha",
+  "description": "小说原文按需检索插件：支持导入 TXT 原文（自动识别 UTF-8/GBK）、AI 自主判断何时查原文、一键切换「本次先查再写」、查书便签、一键恢复初始设置（保留书库与绑定），以及「李熙妍 / 冬浦小依悬浮小手机」通配深度联动（兼容新版无 Shadow DOM 与旧版 Shadow DOM，内置强制简体中文输出锁、先查再回、便签、先查重写与版本切换）。",
+  "auto_update": true,
+  "minimum_client_version": "1.12.0"
+}
